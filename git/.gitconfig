@@ -1,5 +1,6 @@
 [user]
 	email = merlin.ludwig@gmail.com
 	name = Merlin Ludwig
-[pull]
-	rebase = false
+	signingKey = E51FE4889F070C01
+[core]
+	editor = vim
